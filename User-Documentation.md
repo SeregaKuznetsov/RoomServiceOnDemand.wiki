@@ -24,8 +24,13 @@ Alternative flows:
 Alternative flow: If at least one of the fields in the form is incorrect, the user will get a message "User not found!"
 ***
 
+## Open request list
+1. Sign in with admin or user account
+2.1 For admin: system will show all active requests from all users
+2.2 For user: system will show all already created requests
+
 ## [Create request](https://github.com/SeregaKuznetsov/RoomServiceOnDemand/blob/master/docs/Uses%20Cases.md#request-for-cleaning-creation)
-1. Sign in with already registered account
+1. Open request list
 2. Press "Create new" button
 3. In appeared pop-up window in the right side enter following data:
 * room number (only digits)
@@ -57,3 +62,7 @@ Alternative flow: If the user has specified the time NOT in the range from 10 am
 5. Enter text message of feedback
 6. Feedback was saved in database
 7. Entered feedback text was sent to admin's gmail 
+
+## [Change language](https://github.com/SeregaKuznetsov/RoomServiceOnDemand/blob/master/docs/Uses%20Cases.md#change-of-language)
+1. Open any page from [website](https://whispering-scrubland-01815.herokuapp.com/signUp)
+2. Click on "EN" or "RU" text in right top corner to change language
