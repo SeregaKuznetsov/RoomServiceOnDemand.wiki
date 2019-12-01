@@ -39,7 +39,7 @@
 4. Press "Create" button
 5. Request with the specified date, time and room number was successfully created in system
 6. Message about request was sent to administrator's gmail account 
-(log: `roomserviceondemand@gmail.com` pas: `Qazxswedc!`  )
+(log:`roomserviceondemand@gmail.com` pas:`Qazxswedc!`  )
 
 **Alternative flow**: If the user has specified the time NOT in the range from 10 am to 6 pm, the request will be not created and the user will get a message "Error: Time bounds for requests should be between 10:00 and 18:00"
 ***
@@ -52,7 +52,7 @@
 5. Add comment if you want - it will be in message
 6. Press button "Change"
 7. Requests successfully changes its status
-8. Email with new status and comment message was sent to user, who created this request
+8. Email with new status and comment message was sent to user's email, who created this request
 ***
 
 ## [Send feedback about cleaning](https://github.com/SeregaKuznetsov/RoomServiceOnDemand/blob/master/docs/Uses%20Cases.md#feedback-on-the-cleaning-filling)
