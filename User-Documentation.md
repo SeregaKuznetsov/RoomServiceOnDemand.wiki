@@ -39,3 +39,12 @@ Alternative flow: If at least one of the fields in the form is incorrect, the us
 Alternative flow: If the user has specified the time NOT in the range from 10 am to 6 pm, the request will be not created and the user will get a message "Error: Time bounds for requests should be between 10:00 and 18:00"
 ***
 
+## [Change request status](https://github.com/SeregaKuznetsov/RoomServiceOnDemand/blob/master/docs/Uses%20Cases.md#request-status-change)
+1. Logout if you are already logged in (click "Logout" in right top corner)
+2. Sign in with admin account (log: `admin@mail.ru` pas: `password1`)
+3. Choose one of exiting requests and press "Edit" button
+4. In appeared pop-up window in the right side choose a new status from drop down list.
+5. Add comment if you want - it will be in message
+6. Press button "Change"
+7. Requests successfully changes its status
+8. Email with new status and comment message was sent to user, who created this request
