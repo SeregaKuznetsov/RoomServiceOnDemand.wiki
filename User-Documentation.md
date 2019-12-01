@@ -48,3 +48,12 @@ Alternative flow: If the user has specified the time NOT in the range from 10 am
 6. Press button "Change"
 7. Requests successfully changes its status
 8. Email with new status and comment message was sent to user, who created this request
+
+## [Send feedback about cleaning](https://github.com/SeregaKuznetsov/RoomServiceOnDemand/blob/master/docs/Uses%20Cases.md#feedback-on-the-cleaning-filling)
+1. Sign in with already created user account
+2. Choose any created request with status "Done"
+3. Press "Feedback" button
+4. Choose stars for grading
+5. Enter text message of feedback
+6. Feedback was saved in database
+7. Entered feedback text was sent to admin's gmail 
