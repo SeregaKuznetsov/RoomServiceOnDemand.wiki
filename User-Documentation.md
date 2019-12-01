@@ -9,8 +9,7 @@
 4. Press "Sign Up" button
 5. User was successfully registered and redirected to login page
 
-***
-Alternative flows:
+**Alternative flows**:
 1. If at least one of the fields in the form is incorrect, the user will get a message of what was exactly was incorrect. (f.e. "Password length should be at least 8 symbols!" or "Phone number should be in correct international format, starting with '+' !")
 2. If user with entered email is already exists in system, the user will get a message about it: "User with provided login already exists!"
 ***
@@ -20,14 +19,15 @@ Alternative flows:
 2. Enter all required data: email and password
 3. User was successfully logged in and redirected to user web-panel
 
-***
-Alternative flow: If at least one of the fields in the form is incorrect, the user will get a message "User not found!"
+
+**Alternative flow**: If at least one of the fields in the form is incorrect, the user will get a message "User not found!"
 ***
 
-## Open request list
-1. Sign in with admin or user account
-2.1 For admin: system will show all active requests from all users
-2.2 For user: system will show all already created requests
+## [Open request list](https://github.com/SeregaKuznetsov/RoomServiceOnDemand/blob/master/docs/Uses%20Cases.md#request-list)
+ Sign in with admin or user account
+*  For admin: system will show all active requests from all users 
+*  For user: system will show all already created requests
+***
 
 ## [Create request](https://github.com/SeregaKuznetsov/RoomServiceOnDemand/blob/master/docs/Uses%20Cases.md#request-for-cleaning-creation)
 1. Open request list
@@ -40,8 +40,8 @@ Alternative flow: If at least one of the fields in the form is incorrect, the us
 5. Request with the specified date, time and room number was successfully created in system
 6. Message about request was sent to administrator's gmail account 
 (log: `roomserviceondemand@gmail.com` pas: `Qazxswedc!`  )
-***
-Alternative flow: If the user has specified the time NOT in the range from 10 am to 6 pm, the request will be not created and the user will get a message "Error: Time bounds for requests should be between 10:00 and 18:00"
+
+**Alternative flow**: If the user has specified the time NOT in the range from 10 am to 6 pm, the request will be not created and the user will get a message "Error: Time bounds for requests should be between 10:00 and 18:00"
 ***
 
 ## [Change request status](https://github.com/SeregaKuznetsov/RoomServiceOnDemand/blob/master/docs/Uses%20Cases.md#request-status-change)
@@ -53,6 +53,7 @@ Alternative flow: If the user has specified the time NOT in the range from 10 am
 6. Press button "Change"
 7. Requests successfully changes its status
 8. Email with new status and comment message was sent to user, who created this request
+***
 
 ## [Send feedback about cleaning](https://github.com/SeregaKuznetsov/RoomServiceOnDemand/blob/master/docs/Uses%20Cases.md#feedback-on-the-cleaning-filling)
 1. Sign in with already created user account
@@ -62,7 +63,9 @@ Alternative flow: If the user has specified the time NOT in the range from 10 am
 5. Enter text message of feedback
 6. Feedback was saved in database
 7. Entered feedback text was sent to admin's gmail 
+***
 
 ## [Change language](https://github.com/SeregaKuznetsov/RoomServiceOnDemand/blob/master/docs/Uses%20Cases.md#change-of-language)
 1. Open any page from [website](https://whispering-scrubland-01815.herokuapp.com/signUp)
 2. Click on "EN" or "RU" text in right top corner to change language
+***
