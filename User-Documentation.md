@@ -1,4 +1,4 @@
-## [Sign Up](https://github.com/SeregaKuznetsov/RoomServiceOnDemand/blob/master/docs/Uses%20Cases.md#sign-up) process
+## [Sign Up](https://github.com/SeregaKuznetsov/RoomServiceOnDemand/blob/master/docs/Uses%20Cases.md#sign-up)
 1. Go to service [website](https://whispering-scrubland-01815.herokuapp.com/signUp)
 2. Click on "Sign Up" in the right top corner
 3. Enter all required data:
